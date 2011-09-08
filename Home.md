@@ -1,0 +1,1 @@
+Welcome to the BetterBatteryStats-Knowledge-Base wiki!
