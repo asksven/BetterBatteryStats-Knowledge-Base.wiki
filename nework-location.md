@@ -31,6 +31,7 @@ In some cases updating the radio/modem has effect on the network location: the l
 **Related wakelocks:** LocationManagerService, NetworkLocationLocator, WifiService, GpsLocationProvider, *network-location-cell-update*
 
 **References:** 
+
 http://developer.android.com/guide/topics/location/obtaining-user-location.html
 
 http://developer.android.com/reference/android/location/LocationManager.html
