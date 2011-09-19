@@ -16,7 +16,7 @@ Examples of app requesting coarse grained location: weather widgets, latitude, m
 **Know actions:**
 Actions to reduce wakelocks:
 
-* Find the responsible app: look for all *network-location* wakelocks and check for the responsible apps on the second line of the wakelock  
+* Find the responsible app: look for all *network-location* wakelocks and check for the responsible apps on the second line of the list 
 * Check the settings of the app to see if the precision can be changed
 * Use the benefits of Wifi based location (stable location minimizing the update frequencies)
 * Look for alternative apps with a better design   
@@ -28,7 +28,7 @@ Unstable network conditions (frequent handovers between towers) may trigger loca
 
 In some cases updating the radio/modem has effect on the network location: the location is based on the tower information delivered by the RIL.
 
-**Related wakelocks:** none
+**Related wakelocks:** LocationManagerService, NetworkLocationLocator, WifiService, GpsLocationProvider, *network-location-cell-update*
 
 **References:** 
 http://developer.android.com/guide/topics/location/obtaining-user-location.html
