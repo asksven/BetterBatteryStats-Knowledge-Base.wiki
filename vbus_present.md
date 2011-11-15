@@ -14,6 +14,7 @@ No action required.
 
 **Known conditions of occurence:**  
 When plugged in to charger / charging USB port
+
 **Related wakelocks:** 
 
 **References:** 
