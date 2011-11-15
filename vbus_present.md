@@ -1,4 +1,4 @@
-# AlarmManager
+# vbus_present
 
 **Author(s):** sven, credits to Entropy512 @xda-dev
 
