@@ -12,7 +12,9 @@ The Alarm Manager holds a CPU wake lock as long as the alarm receiver's onReceiv
 
 **Know actions:**
 AlarmManager itself is not generating partial wakelocks but the applications (intents) that were set to be called when an alarm goes off do.
+Alarms can be listed through the menu "Actions - Alarms".
 
+Here is a comprehensive guide to analyse Alarms:
 In order to find those Intents run the command `dumpsys alarm`.
 
 This will dump all the alarm events so you can see what is invoking AlarmManager as a wakelock. From there you can find the culprits that have a lot of wakeups. In some instances, you cant do anything about it (Android System), but in others, you can uninstall or disable notifications. Hope this helps in solving your excessive AlarmManager problems.
