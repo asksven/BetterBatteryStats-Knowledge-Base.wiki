@@ -17,5 +17,6 @@ Reduce the wakelock by reducing the amount / number of data traffic requests
 Caused by data traffic
 
 **Related wakelocks:** 
+multipdp
 
 **References:** 
