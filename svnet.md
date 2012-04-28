@@ -7,7 +7,7 @@
 **Speaking Name:** svnet
 
 **Rationale:**
-basic radio management (Galaxy S II specific)
+basic radio management (Galaxy S/S II specific)
 
 **Know actions:**
 No direct actions known, may be conditioned by using a different radio/modem
